@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Browser Buddy</h1>
+    <h2>Quick Links</h2>
+    <div id="quicklinks">
+        <div id="quicklinks-container"></div>
+    </div>
+
+    <h2>Translate</h2>
+    <div id="translate">
+        <textarea id="translate-input" rows="4" placeholder="Type text to translate"></textarea>
+        <button id="translate-button" type="button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-languages"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>
+        </button>
+    </div>
+
+    <h2>Player Stats / Trust Score</h2>
+    <section id="player-score">
+        <input
+            id="player-score-url"
+            type="text"
+            placeholder="Steam profile URL..."
+            autocomplete="off"
+        >
+
+        <div class="player-score-buttons">
+            <button data-url="https://csrep.gg/player/[ID]" class="player-link-button" disabled type="button" style="--player-link-bg: #f4f4f4; --player-link-fg: #1f232b; --player-link-icon-bg: #ac544d; --player-link-icon-fg: #ffffff;">
+                <span class="player-link-button-header">
+                    <span class="player-link-button-icon" aria-hidden="true">CR</span>
+                    <span class="player-link-button-title">CS Rep</span>
+                </span>
+                <span class="player-link-button-domain">csrep.gg</span>
+            </button>
+            <button data-url="https://cs2tracker.gg/stats/[ID]" class="player-link-button" disabled type="button" style="--player-link-bg: #1f232b; --player-link-fg: #f5f7ff; --player-link-icon-bg: #6e9fee; --player-link-icon-fg: #ffffff;">
+                <span class="player-link-button-header">
+                    <span class="player-link-button-icon" aria-hidden="true">T</span>
+                    <span class="player-link-button-title">CS2 Tracker</span>
+                </span>
+                <span class="player-link-button-domain">cs2tracker.gg</span>
+            </button>
+            <button data-url="https://csstats.gg/player/[ID]" class="player-link-button" disabled type="button" style="--player-link-bg: #fbac18; --player-link-fg: #1f232b; --player-link-icon-bg: #283a8a; --player-link-icon-fg: #ffffff;">
+                <span class="player-link-button-header">
+                    <span class="player-link-button-icon" aria-hidden="true">S</span>
+                    <span class="player-link-button-title">CS Stats</span>
+                </span>
+                <span class="player-link-button-domain">csstats.gg</span>
+            </button>
+            <button data-url="https://cs2track.com/player/[ID]" class="player-link-button" disabled type="button" style="--player-link-bg: #d9e2ff; --player-link-fg: #283a8a; --player-link-icon-bg: #283a8a; --player-link-icon-fg: #ffffff;">
+                <span class="player-link-button-header">
+                    <span class="player-link-button-icon" aria-hidden="true">C</span>
+                    <span class="player-link-button-title">C2T</span>
+                </span>
+                <span class="player-link-button-domain">cs2track.com</span>
+            </button>
+        </div>
+
+        <div class="player-score-groups">
+            <p>Stats + Cheats</p>
+            <p>Stats</p>
+        </div>
+    </section>
+    <script type="module" src="/src/index.ts"></script>
+</body>
+</html>

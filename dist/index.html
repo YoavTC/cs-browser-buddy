@@ -1,71 +1,295 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-  <script type="module" crossorigin src="/assets/index-DwUe3eQm.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-CkiR3J1q.css">
-</head>
-<body>
-    <h1>Browser Buddy</h1>
-    <h2>Quick Links</h2>
-    <div id="quicklinks">
-        <div id="quicklinks-container"></div>
-    </div>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<script type="module" crossorigin src="/assets/index-BdX9Zyey.js"></script>
+		<link rel="stylesheet" crossorigin href="/assets/index-DaugvVcQ.css">
+	</head>
+	<body>
+		<h1>Browser Buddy</h1>
+		<h2>Quick Links</h2>
+		<div id="quicklinks">
+			<div id="quicklinks-container"></div>
+		</div>
 
-    <h2>Translate</h2>
-    <div id="translate">
-        <textarea id="translate-input" rows="4" placeholder="Type text to translate"></textarea>
-        <button id="translate-button" type="button">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-languages"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>
-        </button>
-    </div>
+		<h2>Translate</h2>
+		<div id="translate">
+			<textarea
+				id="translate-input"
+				rows="4"
+				placeholder="Type text to translate"
+			></textarea>
+			<button id="translate-button" type="button">
+				<svg
+					xmlns="http://www.w3.org/2000/svg"
+					width="24"
+					height="24"
+					viewBox="0 0 24 24"
+					fill="none"
+					stroke="currentColor"
+					stroke-width="2"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+					class="lucide lucide-languages"
+				>
+					<path d="m5 8 6 6"></path>
+					<path d="m4 14 6-6 2-3"></path>
+					<path d="M2 5h12"></path>
+					<path d="M7 2h1"></path>
+					<path d="m22 22-5-10-5 10"></path>
+					<path d="M14 18h6"></path>
+				</svg>
+			</button>
+		</div>
 
-    <h2>Player Stats / Trust Score</h2>
-    <section id="player-score">
-        <input
-            id="player-score-url"
-            type="text"
-            placeholder="Steam profile URL..."
-            autocomplete="off"
-        >
+		<h2>Common Phrases</h2>
+		<div id="common-phrases">
+			<table class="custom-table">
+				<tbody>
+					<tr>
+						<td>🇬🇧 English</td>
+						<td>Hello</td>
+						<td>Please</td>
+						<td>Nice</td>
+						<td>Thanks</td>
+						<td>Drop</td>
+						<td>Rush</td>
+						<td>Quiet</td>
+						<td>Fuck</td>
+					</tr>
+					<tr>
+						<td>🇷🇺 Russian</td>
+						<td>
+							<span class="phrase">Привет</span
+							><span class="phonetic-phrase">pree-vyet</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Пожалуйста</span
+							><span class="phonetic-phrase">pa-zha-loo-sta</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Красиво</span
+							><span class="phonetic-phrase">kra-see-va</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Спасибо</span
+							><span class="phonetic-phrase">spa-see-ba</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Дропни</span
+							><span class="phonetic-phrase">drop-nee</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Раш</span
+							><span class="phonetic-phrase">rash</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Тихо</span
+							><span class="phonetic-phrase">tee-kha</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Блять</span
+							><span class="phonetic-phrase">blyat</span
+							><button class="speak-phrase"></button>
+						</td>
+					</tr>
+					<tr>
+						<td>🇹🇷 Turkish</td>
+						<td>
+							<span class="phrase">Selam</span
+							><span class="phonetic-phrase">se-lam</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Lütfen</span
+							><span class="phonetic-phrase">loot-fen</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Güzel</span
+							><span class="phonetic-phrase">goo-zel</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Sağ ol</span
+							><span class="phonetic-phrase">sah ol</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">At</span
+							><span class="phonetic-phrase">aht</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Rushla</span
+							><span class="phonetic-phrase">roosh-la</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Sessiz</span
+							><span class="phonetic-phrase">ses-siz</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Siktir</span
+							><span class="phonetic-phrase">sik-teer</span
+							><button class="speak-phrase"></button>
+						</td>
+					</tr>
+					<tr>
+						<td>🇩🇪 German</td>
+						<td>
+							<span class="phrase">Hallo</span
+							><span class="phonetic-phrase">ha-lo</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Bitte</span
+							><span class="phonetic-phrase">bit-te</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Geil</span
+							><span class="phonetic-phrase">guy-l</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Danke</span
+							><span class="phonetic-phrase">dan-ke</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Droppen</span
+							><span class="phonetic-phrase">dro-pen</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Rushen</span
+							><span class="phonetic-phrase">roo-shen</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Ruhig</span
+							><span class="phonetic-phrase">roo-hig</span
+							><button class="speak-phrase"></button>
+						</td>
+						<td>
+							<span class="phrase">Scheiße</span
+							><span class="phonetic-phrase">shai-se</span
+							><button class="speak-phrase"></button>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
 
-        <div class="player-score-buttons">
-            <button data-url="https://csrep.gg/player/[ID]" class="player-link-button" disabled type="button" style="--player-link-bg: #f4f4f4; --player-link-fg: #1f232b; --player-link-icon-bg: #ac544d; --player-link-icon-fg: #ffffff;">
-                <span class="player-link-button-header">
-                    <span class="player-link-button-icon" aria-hidden="true">CR</span>
-                    <span class="player-link-button-title">CS Rep</span>
-                </span>
-                <span class="player-link-button-domain">csrep.gg</span>
-            </button>
-            <button data-url="https://cs2tracker.gg/stats/[ID]" class="player-link-button" disabled type="button" style="--player-link-bg: #1f232b; --player-link-fg: #f5f7ff; --player-link-icon-bg: #6e9fee; --player-link-icon-fg: #ffffff;">
-                <span class="player-link-button-header">
-                    <span class="player-link-button-icon" aria-hidden="true">T</span>
-                    <span class="player-link-button-title">CS2 Tracker</span>
-                </span>
-                <span class="player-link-button-domain">cs2tracker.gg</span>
-            </button>
-            <button data-url="https://csstats.gg/player/[ID]" class="player-link-button" disabled type="button" style="--player-link-bg: #fbac18; --player-link-fg: #1f232b; --player-link-icon-bg: #283a8a; --player-link-icon-fg: #ffffff;">
-                <span class="player-link-button-header">
-                    <span class="player-link-button-icon" aria-hidden="true">S</span>
-                    <span class="player-link-button-title">CS Stats</span>
-                </span>
-                <span class="player-link-button-domain">csstats.gg</span>
-            </button>
-            <button data-url="https://cs2track.com/player/[ID]" class="player-link-button" disabled type="button" style="--player-link-bg: #d9e2ff; --player-link-fg: #283a8a; --player-link-icon-bg: #283a8a; --player-link-icon-fg: #ffffff;">
-                <span class="player-link-button-header">
-                    <span class="player-link-button-icon" aria-hidden="true">C</span>
-                    <span class="player-link-button-title">C2T</span>
-                </span>
-                <span class="player-link-button-domain">cs2track.com</span>
-            </button>
-        </div>
+		<h2>Player Stats / Trust Score</h2>
+		<section id="player-score">
+			<input
+				id="player-score-url"
+				type="text"
+				placeholder="Steam profile URL..."
+				autocomplete="off"
+			/>
 
-        <div class="player-score-groups">
-            <p>Stats + Cheats</p>
-            <p>Stats</p>
-        </div>
-    </section>
-</body>
+			<div class="player-score-buttons">
+				<button
+					data-url="https://csrep.gg/player/[ID]"
+					class="player-link-button"
+					disabled
+					type="button"
+					style="
+						--player-link-bg: #f4f4f4;
+						--player-link-fg: #1f232b;
+						--player-link-icon-bg: #ac544d;
+						--player-link-icon-fg: #ffffff;
+					"
+				>
+					<span class="player-link-button-header">
+						<span class="player-link-button-icon" aria-hidden="true"
+							>CR</span
+						>
+						<span class="player-link-button-title">CS Rep</span>
+					</span>
+					<span class="player-link-button-domain">csrep.gg</span>
+				</button>
+				<button
+					data-url="https://cs2tracker.gg/stats/[ID]"
+					class="player-link-button"
+					disabled
+					type="button"
+					style="
+						--player-link-bg: #1f232b;
+						--player-link-fg: #f5f7ff;
+						--player-link-icon-bg: #6e9fee;
+						--player-link-icon-fg: #ffffff;
+					"
+				>
+					<span class="player-link-button-header">
+						<span class="player-link-button-icon" aria-hidden="true"
+							>T</span
+						>
+						<span class="player-link-button-title"
+							>CS2 Tracker</span
+						>
+					</span>
+					<span class="player-link-button-domain">cs2tracker.gg</span>
+				</button>
+				<button
+					data-url="https://csstats.gg/player/[ID]"
+					class="player-link-button"
+					disabled
+					type="button"
+					style="
+						--player-link-bg: #fbac18;
+						--player-link-fg: #1f232b;
+						--player-link-icon-bg: #283a8a;
+						--player-link-icon-fg: #ffffff;
+					"
+				>
+					<span class="player-link-button-header">
+						<span class="player-link-button-icon" aria-hidden="true"
+							>S</span
+						>
+						<span class="player-link-button-title">CS Stats</span>
+					</span>
+					<span class="player-link-button-domain">csstats.gg</span>
+				</button>
+				<button
+					data-url="https://cs2track.com/player/[ID]"
+					class="player-link-button"
+					disabled
+					type="button"
+					style="
+						--player-link-bg: #d9e2ff;
+						--player-link-fg: #283a8a;
+						--player-link-icon-bg: #283a8a;
+						--player-link-icon-fg: #ffffff;
+					"
+				>
+					<span class="player-link-button-header">
+						<span class="player-link-button-icon" aria-hidden="true"
+							>C</span
+						>
+						<span class="player-link-button-title">C2T</span>
+					</span>
+					<span class="player-link-button-domain">cs2track.com</span>
+				</button>
+			</div>
+
+			<div class="player-score-groups">
+				<p>Stats + Cheats</p>
+				<p>Stats</p>
+			</div>
+		</section>
+	</body>
 </html>

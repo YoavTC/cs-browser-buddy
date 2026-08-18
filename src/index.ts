@@ -38,6 +38,7 @@ const playerStatsButtonsEl = document.querySelectorAll<HTMLButtonElement>(
 	"button.player-link-button",
 );
 const phraseAudioPathCache = new Map<string, string>();
+const publicAssetBaseUrl = import.meta.env.BASE_URL;
 let SteamID: string = "";
 
 main();
@@ -241,13 +242,17 @@ async function resolvePhraseAudioPath(languageCode: string, clipName: string) {
 
 function buildPhraseAudioCandidates(languageCode: string, clipName: string) {
 	const extensions = ["mp3", "wav", "ogg"];
-	const roots = ["/source/sfx/phrases", "/src/sfx/phrases"];
+	const roots = [buildPublicAssetPath("sfx/phrases")];
 
 	return roots.flatMap((root) =>
 		extensions.map(
 			(extension) => `${root}/${languageCode}/${clipName}.${extension}`,
 		),
 	);
+}
+
+function buildPublicAssetPath(path: string) {
+	return `${publicAssetBaseUrl}${path.replace(/^\/+/, "")}`;
 }
 
 function canLoadAudio(path: string) {
@@ -352,7 +357,7 @@ function renderQuicklink(quicklink: Quicklink): HTMLElement {
     style="background-color: #${quicklink.hexColorBg}; color: #${quicklink.hexColor};">
 
     <div class="quicklinks-item-title">
-        <img src="src/quicklinks-favicons/${quicklink.name}.png">
+	    <img src="${buildPublicAssetPath(`quicklinks-favicons/${quicklink.name}.png`)}">
         <h3>${quicklink.title}</h3> &nbsp; <h3 class="quicklinks-item-domain">${quicklink.domain}</h3>
     </div>
     <p class="quicklinks-item-description">${quicklink.description}</p>

@@ -23,11 +23,47 @@ const quicklinks: Quicklink[] = [
 	{
 		name: "cs2flow",
 		title: "Map Callouts",
-		description: "Easy nade lineup guides",
+		description: "Interactive map callouts guide",
 		URL: "https://cs2flow.com/maps#map-dust_2", // ID to scroll to relevant section
 		domain: "cs2flow.com",
 		hexColor: "000000",
 		hexColorBg: "f5f5f5",
+	},
+	{
+		name: "procrosshairs",
+		title: "Crosshairs DB",
+		description: "Pro players crosshairs database",
+		URL: "https://procrosshairs.com/",
+		domain: "procrosshairs.com",
+		hexColor: "ffffff",
+		hexColorBg: "5f9579",
+	},
+	{
+		name: "mapwinrate",
+		title: "Map Winrates",
+		description: "Winrate and pickrate for each map",
+		URL: "https://blitz.gg/cs2/stats/maps",
+		domain: "blitz.gg",
+		hexColor: "ffffff",
+		hexColorBg: "0e1015",
+	},
+	{
+		name: "hltv",
+		title: "HLTV",
+		description: "Everything esports",
+		URL: "https://www.hltv.org/",
+		domain: "hltv.org",
+		hexColor: "ffffff",
+		hexColorBg: "325479",
+	},
+	{
+		name: "csfloat",
+		title: "csfloat",
+		description: "Skins & stuff",
+		URL: "https://csfloat.com/",
+		domain: "csfloat.com",
+		hexColor: "ffffff",
+		hexColorBg: "676a6c",
 	},
 ];
 

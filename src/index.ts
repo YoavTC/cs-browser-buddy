@@ -84,6 +84,25 @@ function main() {
 	setupTranslateInput();
 	setupPlayerStats();
 	setupCommonPhraseControls();
+
+	document.querySelectorAll<HTMLImageElement>("img[data-icon]").forEach((img) => {
+		img.src = buildPublicAssetPath(img.dataset.icon!);
+	});
+
+	const hideTitleButton =document.getElementById('hide-title');
+	const titleEl = document.getElementById('title')!;
+	const HIDE_TITLE_KEY = "hideTitle";
+	try {
+		if (localStorage.getItem(HIDE_TITLE_KEY) === "1") {
+			titleEl.style.display = 'none';
+		}
+	} catch {}
+	hideTitleButton?.addEventListener("click", () => {
+		titleEl.style.display = 'none';
+		try {
+			localStorage.setItem(HIDE_TITLE_KEY, "1");
+		} catch {}
+	});
 }
 
 function setupCommonPhraseControls() {

@@ -29,8 +29,7 @@ body {
 	margin: 0;
 	padding: 0;
 	height: 100%;
-	background:
-		linear-gradient(180deg, #edf5ff 0%, #dfeaf9 100%);
+	background: #e6f0fc;
 	color: var(--text);
 	font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
 	line-height: 1.45;
@@ -79,7 +78,23 @@ h4 {
 
 .topbar {
 	padding: 14px 0 16px;
-	background: linear-gradient(180deg, rgba(255,255,255,0.22), rgba(255,255,255,0));
+	background: transparent;
+}
+
+.topbar h1 {
+	display: inline-block;
+	margin-right: 12px;
+	vertical-align: middle;
+}
+
+#hide-title {
+	vertical-align: middle;
+	padding: 4px 10px;
+	border: 1px solid rgba(40, 91, 146, 0.7);
+	background: #e3f0ff;
+	color: var(--text);
+	cursor: pointer;
+	font-weight: 700;
 }
 
 .eyebrow {
@@ -105,9 +120,8 @@ h1 {
 }
 
 .panel {
-	background: linear-gradient(180deg, rgba(255,255,255,0.72), rgba(234,245,255,0.82));
+	background: rgba(244,250,255,0.8);
 	border: 1px solid rgba(96, 138, 180, 0.45);
-	box-shadow: inset 0 1px 0 rgba(255,255,255,0.8), 0 1px 0 rgba(88, 130, 170, 0.12);
 	padding: 12px;
 	min-height: 0;
 }
@@ -140,7 +154,6 @@ h1 {
 	font-size: 0.96rem;
 	outline: none;
 	line-height: 1.5;
-	box-shadow: inset 0 1px 2px rgba(31, 77, 121, 0.08);
 }
 
 #translate-input {
@@ -158,11 +171,10 @@ h1 {
 	align-self: flex-start;
 	padding: 8px 12px;
 	border: 1px solid rgba(40, 91, 146, 0.7);
-	background: linear-gradient(180deg, #edf6ff 0%, #d9ebff 100%);
+	background: #e3f0ff;
 	color: var(--text);
 	cursor: pointer;
 	font-weight: 700;
-	box-shadow: inset 0 1px 0 rgba(255,255,255,0.75);
 }
 
 .player-score-buttons {
@@ -179,12 +191,11 @@ h1 {
 	gap: 8px;
 	min-height: 96px;
 	padding: 10px 12px;
-	background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(214,232,255,0.76));
+	background: #e9f2ff;
 	border: 1px solid rgba(83, 126, 173, 0.42);
-	color: var(--player-link-fg, #111111);
+	color: #1a1d22;
 	cursor: pointer;
 	text-align: left;
-	box-shadow: inset 0 1px 0 rgba(255,255,255,0.7);
 }
 
 .player-link-button:disabled {
@@ -203,11 +214,12 @@ h1 {
 	place-items: center;
 	width: 30px;
 	height: 30px;
-	border: 1px solid rgba(17, 17, 17, 0.18);
-	background: var(--player-link-icon-bg, #1a1a1a);
-	color: var(--player-link-icon-fg, #ffffff);
-	font-size: 0.72rem;
-	font-weight: 700;
+}
+
+.player-link-button-icon img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
 }
 
 .player-link-button-title {
@@ -242,10 +254,9 @@ h1 {
 	display: block;
 	padding: 10px 12px;
 	border: 1px solid rgba(107, 146, 186, 0.42);
-	background: linear-gradient(180deg, rgba(255,255,255,0.5), rgba(218,234,255,0.3));
+	background: rgba(240,247,255,0.4);
 	color: var(--text);
 	min-height: 80px;
-	box-shadow: inset 0 1px 0 rgba(255,255,255,0.64);
 }
 
 .quicklinks-item-title {
@@ -264,6 +275,7 @@ h1 {
 
 .quicklinks-item-title h3 {
 	margin: 0;
+	color: inherit;
 	font-size: 1.02rem;
 }
 
@@ -281,7 +293,7 @@ h1 {
 	width: 100%;
 	min-width: 860px;
 	border-collapse: collapse;
-	background: linear-gradient(180deg, rgba(255,255,255,0.76), rgba(233,242,255,0.76));
+	background: rgba(244,249,255,0.76);
 	border: 1px solid rgba(104, 145, 185, 0.5);
 }
 
@@ -294,7 +306,7 @@ h1 {
 .custom-table td:first-child {
 	width: 150px;
 	font-weight: 700;
-	background: linear-gradient(180deg, rgba(214,228,255,0.9), rgba(194,216,248,0.75));
+	background: rgba(204,222,251,0.85);
 	text-align: center;
 	white-space: nowrap;
 }
@@ -338,13 +350,12 @@ h1 {
 	min-width: 64px;
 	height: 26px;
 	padding: 0 9px;
-	background: linear-gradient(180deg, #edf6ff, #d9ebff);
+	background: #e3f0ff;
 	border: 1px solid rgba(92, 126, 165, 0.52);
 	color: var(--text);
 	font-size: 0.7rem;
 	font-weight: 700;
 	cursor: pointer;
-	box-shadow: inset 0 1px 0 rgba(255,255,255,0.7);
 }
 
 .copy-phrase.is-copied {

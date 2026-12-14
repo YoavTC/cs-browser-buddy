@@ -3,28 +3,27 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Document</title>
-		<script type="module" crossorigin src="./assets/index-Cnfl-8u7.js"></script>
-		<link rel="stylesheet" crossorigin href="./assets/index-D43hGj-9.css">
+		<title>CS Browser Buddy</title>
+		<script type="module" crossorigin src="./assets/index-v_LLdnjk.js"></script>
+		<link rel="stylesheet" crossorigin href="./assets/index-BpY1cm0O.css">
 	</head>
 	<body>
 		<div class="page-shell">
-			<header class="topbar">
+			<header class="topbar" id="title">
 				<div>
-					<h1><i>CS2 Browser Buddy</i></h1>
+					<h1><i>CS2 Browser Buddy</i></h1> <button id="hide-title" title="Clear cookies to restore (:">Hide Title</button>
 				</div>
 			</header>
 
 			<div class="utility-row">
 				<section id="translate" class="panel">
-					<div class="section-label">Translate</div>
 					<textarea
 						id="translate-input"
 						rows="4"
 						placeholder="Type text to translate"
 					></textarea>
 					<button id="translate-button" type="button" aria-label="Translate text">
-						Translate
+						Translate to English
 					</button>
 				</section>
 
@@ -43,15 +42,9 @@
 							class="player-link-button"
 							disabled
 							type="button"
-							style="
-								--player-link-bg: #f5f5f5;
-								--player-link-fg: #1a1d22;
-								--player-link-icon-bg: #b55d4c;
-								--player-link-icon-fg: #ffffff;
-							"
 						>
 							<span class="player-link-button-header">
-								<span class="player-link-button-icon" aria-hidden="true">CR</span>
+								<span class="player-link-button-icon" aria-hidden="true"><img data-icon="icons/csrep.svg" alt="" /></span>
 								<span class="player-link-button-title">CS Rep</span>
 							</span>
 							<span class="player-link-button-domain">csrep.gg</span>
@@ -61,15 +54,9 @@
 							class="player-link-button"
 							disabled
 							type="button"
-							style="
-								--player-link-bg: #111827;
-								--player-link-fg: #edf2ff;
-								--player-link-icon-bg: #6a8ef6;
-								--player-link-icon-fg: #ffffff;
-							"
 						>
 							<span class="player-link-button-header">
-								<span class="player-link-button-icon" aria-hidden="true">T</span>
+								<span class="player-link-button-icon" aria-hidden="true"><img data-icon="icons/cs2tracker.png" alt="" /></span>
 								<span class="player-link-button-title">CS2 Tracker</span>
 							</span>
 							<span class="player-link-button-domain">cs2tracker.gg</span>
@@ -79,15 +66,9 @@
 							class="player-link-button"
 							disabled
 							type="button"
-							style="
-								--player-link-bg: #f0b13b;
-								--player-link-fg: #1a1d22;
-								--player-link-icon-bg: #1e2a4a;
-								--player-link-icon-fg: #ffffff;
-							"
 						>
 							<span class="player-link-button-header">
-								<span class="player-link-button-icon" aria-hidden="true">S</span>
+								<span class="player-link-button-icon" aria-hidden="true"><img data-icon="icons/csstats.svg" alt="" /></span>
 								<span class="player-link-button-title">CS Stats</span>
 							</span>
 							<span class="player-link-button-domain">csstats.gg</span>
@@ -97,15 +78,9 @@
 							class="player-link-button"
 							disabled
 							type="button"
-							style="
-								--player-link-bg: #dfe7ff;
-								--player-link-fg: #1a2749;
-								--player-link-icon-bg: #2d4b8d;
-								--player-link-icon-fg: #ffffff;
-							"
 						>
 							<span class="player-link-button-header">
-								<span class="player-link-button-icon" aria-hidden="true">C</span>
+								<span class="player-link-button-icon" aria-hidden="true"><img data-icon="icons/cs2track.svg" alt="" /></span>
 								<span class="player-link-button-title">C2T</span>
 							</span>
 							<span class="player-link-button-domain">cs2track.com</span>
